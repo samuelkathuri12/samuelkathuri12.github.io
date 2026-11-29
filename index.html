@@ -1,471 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Samtech Nexus Limited</title>
-  <style>
-    :root {
-      --bg-dark: #071124;
-      --bg-card: #0f2040;
-      --gold: #d4af37;
-      --text-light: #f8fafc;
-      --text-muted: #cbd5e1;
-      --whatsapp: #25d366;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-dark);
-      color: var(--text-light);
-      line-height: 1.6;
-    }
-
-    /* Header / Navbar */
-    header {
-      background-color: #050c1a;
-      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
-      padding: 1rem 2rem;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .logo {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    nav a {
-      color: var(--text-light);
-      text-decoration: none;
-      margin-left: 1.5rem;
-      font-size: 0.95rem;
-    }
-
-    nav a:hover {
-      color: var(--gold);
-    }
-
-    /* Hero Section */
-    .hero {
-      text-align: center;
-      padding: 5rem 1.5rem;
-      background: linear-gradient(180deg, #0c1d3d 0%, var(--bg-dark) 100%);
-    }
-
-    .hero h1 {
-      font-size: 2.6rem;
-      color: var(--gold);
-      margin-bottom: 1rem;
-      letter-spacing: 1px;
-    }
-
-    .hero p {
-      max-width: 700px;
-      margin: 0 auto 2rem;
-      font-size: 1.15rem;
-      color: var(--text-muted);
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 0.85rem 1.75rem;
-      border-radius: 6px;
-      font-weight: 700;
-      text-decoration: none;
-      margin: 0.4rem;
-      background-color: var(--whatsapp);
-      color: #052e16;
-    }
-
-    .btn-outline {
-      background-color: transparent;
-      border: 2px solid var(--gold);
-      color: var(--gold);
-    }
-
-    /* Sections */
-    section {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-
-    .section-header h2 {
-      font-size: 2rem;
-      color: var(--gold);
-      margin-bottom: 0.5rem;
-    }
-
-    .section-header p {
-      color: var(--text-muted);
-    }
-
-    /* Grid & Cards */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background-color: var(--bg-card);
-      border: 1px solid rgba(212, 175, 55, 0.2);
-      border-radius: 10px;
-      padding: 1.75rem;
-    }
-
-    .card span {
-      display: block;
-      font-size: 0.9rem;
-      font-weight: 800;
-      color: var(--gold);
-      margin-bottom: 0.5rem;
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    /* About & Contact */
-    .info-box {
-      background-color: var(--bg-card);
-      border: 1px solid rgba(212, 175, 55, 0.2);
-      border-radius: 10px;
-      padding: 2rem;
-      color: var(--text-muted);
-    }
-
-    .info-box p {
-      margin-bottom: 1rem;
-    }
-
-    .info-box strong {
-      color: var(--text-light);
-    }
-
-    .info-box a {
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      border-top: 1px solid rgba(212, 175, 55, 0.2);
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Header -->
-  <header>
-    <a href="#" class="logo">Samtech Nexus Limited</a>
-    <nav>
-      <a href="#services">Services</a>
-      <a href="#accessories">Accessories</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-  </div>
-<style>
-<style>
-  /* ==================== HERO SECTION ==================== */
-  .hero-section {
-    background: linear-gradient(135deg, #0b1120 0%, #0f172a 100%);
-    color: #f8fafc;
-    padding: 100px 20px;
-    text-align: center;
-    border-bottom: 1px solid #334155;
-    position: relative;
-  }
-
-  .hero-content {
-    max-width: 800px;
-    margin: 0 auto;
-    position: relative;
-    z-index: 2;
-  }
-
-  .hero-content h1 {
-    font-size: 2.8rem;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 16px;
-    color: #D4AF37; /* Metallic Gold Title */
-  }
-
-  .hero-content p {
-    font-size: 1.15rem;
-    color: #cbd5e1;
-    margin-bottom: 36px;
-    line-height: 1.6;
-  }
-
-  .hero-buttons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-
-  /* WhatsApp Green Button */
-  .btn-whatsapp-hero {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 14px 30px;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
-    color: #ffffff;
-    background-color: #25D366;      /* Official WhatsApp Green */
-    border: 2px solid #25D366;
-    border-radius: 8px;
-    letter-spacing: 0.5px;
-    transition: all 0.3s ease;
-    cursor: pointer;
-  }
-
-  .btn-whatsapp-hero:hover {
-    background-color: #1ebe5d;
-    border-color: #1ebe5d;
-    box-shadow: 0 0 20px rgba(37, 211, 102, 0.45);
-    transform: translateY(-2px);
-  }
-
-  /* Gold Framed Button (Explore Services) */
-  .btn-gold-frame {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 14px 30px;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
-    color: #D4AF37;                  /* Metallic Gold Text */
-    border: 2px solid #D4AF37;       /* Crisp Gold Frame */
-    background-color: rgba(212, 175, 55, 0.06);
-    border-radius: 8px;
-    letter-spacing: 0.5px;
-    transition: all 0.3s ease;
-    cursor: pointer;
-  }
-
-  .btn-gold-frame:hover {
-    background-color: #D4AF37;
-    color: #0b1120;
-    box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
-    transform: translateY(-2px);
-  }
-
-  @media (max-width: 600px) {
-    .hero-content h1 {
-      font-size: 2.1rem;
-    }
-    .btn-whatsapp-hero,
-    .btn-gold-frame {
-      width: 100%;
-    }
-  }
-</style>
-
-<!-- ==================== HERO HTML ==================== -->
-<section class="hero-section">
-  <div class="hero-content">
-    <h1>SAMTECH NEXUS LIMITED</h1>
-    <p>Your trusted hub for graphic design, online government &amp; travel applications, web development, and modern smart devices.</p>
-
-    <div class="hero-buttons">
-      <!-- WhatsApp Green Button -->
-      <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
-         target="_blank" 
-         rel="noopener noreferrer" 
-         class="btn-whatsapp-hero">
-        <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Chat on WhatsApp
-      </a>
-
-      <!-- Gold-Framed Explore Services Button -->
-      <a href="#services" class="btn-gold-frame">
-        Explore Services <i class="fa-solid fa-arrow-down"></i>
-      </a>
-    </div>
-  </div>
-</section>
-  <!-- Our Services -->
-  <section id="services">
-    <div class="section-header">
-      <h2>Our Services</h2>
-      <p>Fast, reliable digital design, documentation, and web solutions</p>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <span>01</span>
-        <h3>Flyer Designing</h3>
-        <p>Eye-catching promotional flyers tailored for businesses, events, and campaigns.</p>
-      </div>
-
-      <div class="card">
-        <span>02</span>
-        <h3>Poster Designing</h3>
-        <p>High-resolution digital and print-ready posters that capture attention.</p>
-      </div>
-
-      <div class="card">
-        <span>03</span>
-        <h3>Invitation Cards</h3>
-        <p>Custom digital and printable invitations for weddings, graduations, and corporate events.</p>
-      </div>
-
-      <div class="card">
-        <span>04</span>
-        <h3>Business Cards</h3>
-        <p>Professional, modern business card designs to elevate your brand identity.</p>
-      </div>
-
-      <div class="card">
-        <span>05</span>
-        <h3>Green Card Application</h3>
-        <p>Guided, accurate assistance with your Diversity Visa (Green Card) entry.</p>
-      </div>
-
-      <div class="card">
-        <span>06</span>
-        <h3>Passport Application</h3>
-        <p>Hassle-free online passport application booking and documentation support.</p>
-      </div>
-
-      <div class="card">
-        <span>07</span>
-        <h3>Visa Application</h3>
-        <p>Step-by-step online visa form processing and document preparation.</p>
-      </div>
-
-      <div class="card">
-        <span>08</span>
-        <h3>KRA PIN Services</h3>
-        <p>Quick KRA PIN registration, retrieval, and iTax profile updates.</p>
-      </div>
-
-      <div class="card">
-        <span>09</span>
-        <h3>Portfolio Creation</h3>
-        <p>Standout personal and creative portfolios to showcase your skills and projects.</p>
-      </div>
-
-      <div class="card">
-        <span>10</span>
-        <h3>Resume / CV Writing</h3>
-        <p>Clean, modern resumes structured to help you land job interviews.</p>
-      </div>
-
-      <div class="card">
-        <span>11</span>
-        <h3>Editing Services</h3>
-        <p>Professional document, photo, and digital content editing.</p>
-      </div>
-
-      <div class="card">
-        <span>12</span>
-        <h3>Website Developing</h3>
-        <p>Responsive, custom websites built for businesses, startups, and individuals.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Tech & Accessories -->
-  <section id="accessories">
-    <div class="section-header">
-      <h2>Tech &amp; Accessories</h2>
-      <p>Quality gadgets and electronics available for order</p>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <span>01</span>
-        <h3>New Model Smartphones</h3>
-        <p>Latest smartphone models with reliable performance and sleek designs.</p>
-      </div>
-
-      <div class="card">
-        <span>02</span>
-        <h3>Laptops</h3>
-        <p>Dependable laptops for business, school, graphic design, and everyday work.</p>
-      </div>
-
-      <div class="card">
-        <span>03</span>
-        <h3>Smart Watches</h3>
-        <p>Modern smartwatches for fitness tracking, notifications, and daily style.</p>
-      </div>
-
-      <div class="card">
-        <span>04</span>
-        <h3>Earpods &amp; Ear Pads</h3>
-        <p>Wireless earpods and comfortable headphones for clear audio on the go.</p>
-      </div>
-    </div>
-  </section>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Samtech Nexus Limited - About & Contact</title>
-  <!-- Font Awesome for clean icons -->
+  <title>Samtech Nexus Limited</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     :root {
-      --navy-dark: #0b1120;      /* Deepest Navy Background */
-      --navy-main: #0f172a;      /* Primary Navy Background */
-      --navy-card: #1e293b;      /* Elevated Card Navy */
-      --navy-input: #0f172a;     /* Form Input Background */
-      --accent: #3b82f6;         /* Bright Tech Blue */
-      --accent-hover: #2563eb;
+      --navy-dark: #0b1120;
+      --navy-main: #0f172a;
+      --navy-card: #1e293b;
+      --navy-input: #0f172a;
+      --gold: #D4AF37;
+      --gold-tint: rgba(212, 175, 55, 0.08);
       --whatsapp: #25D366;
       --whatsapp-hover: #1ebe5d;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
       --text-white: #f8fafc;
       --text-light: #cbd5e1;
       --text-muted: #94a3b8;
       --border: #334155;
       --radius: 12px;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     * {
@@ -476,9 +36,9 @@
     }
 
     body {
+      background-color: var(--navy-main);
       color: var(--text-light);
       line-height: 1.6;
-      background-color: var(--navy-main);
     }
 
     .container {
@@ -499,9 +59,9 @@
 
     .section-tag {
       display: inline-block;
-      background: rgba(59, 130, 246, 0.15);
-      color: #60a5fa;
-      border: 1px solid rgba(59, 130, 246, 0.3);
+      background: rgba(212, 175, 55, 0.12);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.35);
       font-weight: 700;
       font-size: 0.85rem;
       letter-spacing: 1px;
@@ -523,10 +83,256 @@
       font-size: 1.05rem;
     }
 
+    /* ==================== TOP NAVBAR ==================== */
+    .navbar {
+      background-color: rgba(11, 17, 32, 0.95);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.8px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* ==================== HERO SECTION ==================== */
+    .hero-section {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 100%);
+      color: var(--text-white);
+      padding: 100px 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+      color: var(--gold);
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: var(--text-light);
+      margin-bottom: 36px;
+      line-height: 1.6;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-whatsapp-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 30px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      background-color: var(--whatsapp);
+      border: 2px solid var(--whatsapp);
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn-whatsapp-hero:hover {
+      background-color: var(--whatsapp-hover);
+      border-color: var(--whatsapp-hover);
+      box-shadow: 0 0 20px rgba(37, 211, 102, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold-frame {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 30px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      background-color: var(--gold-tint);
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn-gold-frame:hover {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
+      transform: translateY(-2px);
+    }
+
+    /* ==================== SERVICES & ACCESSORIES ==================== */
+    #services {
+      background-color: var(--navy-main);
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    #accessories {
+      background-color: var(--navy-dark);
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
+    }
+
+    .item-card {
+      background-color: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .item-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+
+    .item-number {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      width: fit-content;
+    }
+
+    .item-card h3 {
+      font-size: 1.2rem;
+      color: var(--text-white);
+      margin-bottom: 10px;
+    }
+
+    .item-card p {
+      font-size: 0.94rem;
+      color: var(--text-light);
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+
+    .price-footer {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .price-tag {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .price-tag span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .order-mini-btn {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--whatsapp);
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1px solid rgba(37, 211, 102, 0.45);
+      border-radius: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .order-mini-btn:hover {
+      background-color: var(--whatsapp);
+      color: var(--navy-dark);
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
     /* ==================== ABOUT US SECTION ==================== */
     #about {
-      background-color: var(--navy-dark);
-      border-top: 1px solid var(--border);
+      background-color: var(--navy-main);
       border-bottom: 1px solid var(--border);
     }
 
@@ -567,15 +373,15 @@
     .location-highlight {
       margin-top: 24px;
       padding: 18px;
-      background: rgba(15, 23, 42, 0.7);
-      border-left: 4px solid var(--accent);
+      background: rgba(15, 23, 42, 0.75);
+      border-left: 4px solid var(--gold);
       border-radius: 6px;
       font-size: 0.95rem;
       color: var(--text-light);
     }
 
     .location-highlight strong {
-      color: #60a5fa;
+      color: var(--gold);
       display: block;
       margin-bottom: 6px;
     }
@@ -600,7 +406,7 @@
     }
 
     .mv-item h4 i {
-      color: #60a5fa;
+      color: var(--gold);
     }
 
     .mv-item p {
@@ -627,11 +433,10 @@
     }
 
     .reach-list i {
-      color: #60a5fa;
+      color: var(--gold);
       margin-top: 4px;
     }
 
-    /* 3 Pillars Grid */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -645,13 +450,13 @@
 
     .pillar-card:hover {
       transform: translateY(-5px);
-      border-color: var(--accent);
+      border-color: var(--gold);
     }
 
     .pillar-badge {
       font-size: 0.78rem;
       font-weight: 700;
-      color: #60a5fa;
+      color: var(--gold);
       letter-spacing: 0.8px;
       text-transform: uppercase;
       margin-bottom: 10px;
@@ -671,7 +476,7 @@
 
     /* ==================== CONTACT US SECTION ==================== */
     #contact {
-      background-color: var(--navy-main);
+      background-color: var(--navy-dark);
     }
 
     .contact-grid {
@@ -683,7 +488,7 @@
 
     .contact-info-box {
       padding: 40px;
-      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+      background: linear-gradient(145deg, var(--navy-card) 0%, var(--navy-main) 100%);
     }
 
     .contact-info-box h3 {
@@ -714,14 +519,14 @@
     .method-icon {
       width: 44px;
       height: 44px;
-      background: rgba(59, 130, 246, 0.15);
-      border: 1px solid rgba(59, 130, 246, 0.3);
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
       border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 1.2rem;
-      color: #60a5fa;
+      color: var(--gold);
       flex-shrink: 0;
     }
 
@@ -738,7 +543,7 @@
     }
 
     .method-details a:hover {
-      color: #60a5fa;
+      color: var(--gold);
       text-decoration: underline;
     }
 
@@ -762,7 +567,6 @@
       background-color: var(--whatsapp-hover);
     }
 
-    /* Contact Form */
     .contact-form-card {
       padding: 40px;
     }
@@ -808,7 +612,7 @@
 
     .form-control:focus {
       outline: none;
-      border-color: var(--accent);
+      border-color: var(--gold);
     }
 
     textarea.form-control {
@@ -819,12 +623,12 @@
     .btn-submit {
       width: 100%;
       padding: 14px;
-      background-color: var(--accent);
+      background-color: var(--whatsapp);
       color: #ffffff;
       border: none;
       border-radius: 8px;
       font-size: 1rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -834,10 +638,9 @@
     }
 
     .btn-submit:hover {
-      background-color: var(--accent-hover);
+      background-color: var(--whatsapp-hover);
     }
 
-    /* Responsive Adjustments */
     @media (max-width: 960px) {
       .about-grid, .contact-grid {
         grid-template-columns: 1fr;
@@ -846,9 +649,273 @@
         grid-template-columns: 1fr;
       }
     }
+
+    @media (max-width: 600px) {
+      .hero-content h1 {
+        font-size: 2.1rem;
+      }
+      .btn-whatsapp-hero,
+      .btn-gold-frame {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand-logo">SAMTECH NEXUS LIMITED</a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#accessories">Accessories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>SAMTECH NEXUS LIMITED</h1>
+      <p>Your trusted hub for graphic design, online government &amp; travel applications, web development, and modern smart devices.</p>
+
+      <div class="hero-buttons">
+        <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-whatsapp-hero">
+          <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Chat on WhatsApp
+        </a>
+
+        <a href="#services" class="btn-gold-frame">
+          Explore Services <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OUR SERVICES SECTION ==================== -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Services</h2>
+        <p>Fast, reliable digital design, documentation, and web solutions</p>
+      </div>
+
+      <div class="catalog-grid">
+        <div class="item-card">
+          <div>
+            <span class="item-number">01</span>
+            <h3>Flyer Designing</h3>
+            <p>Eye-catching promotional flyers tailored for businesses, events, and campaigns.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Flyer%20Designing." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">02</span>
+            <h3>Poster Designing</h3>
+            <p>High-resolution digital and print-ready posters that capture attention.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 700</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Poster%20Designing." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">03</span>
+            <h3>Invitation Cards</h3>
+            <p>Custom digital and printable invitations for weddings, graduations, and corporate events.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 600</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Invitation%20Cards." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">04</span>
+            <h3>Business Cards</h3>
+            <p>Professional, modern business card designs to elevate your brand identity.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Design / Print</span>KES 500 – 2,500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Business%20Cards." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">05</span>
+            <h3>Green Card Application</h3>
+            <p>Guided, accurate assistance with your Diversity Visa (Green Card) entry.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Service Fee</span>KES 500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20assistance%20with%20Green%20Card%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">06</span>
+            <h3>Passport Application</h3>
+            <p>Hassle-free online passport application booking and documentation support.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Service Fee</span>KES 1,000</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Passport%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">07</span>
+            <h3>Visa Application</h3>
+            <p>Step-by-step online visa form processing and document preparation.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 2,500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Visa%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">08</span>
+            <h3>KRA PIN Services</h3>
+            <p>Quick KRA PIN registration, retrieval, and iTax profile updates.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 200</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20KRA%20PIN%20Services." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">09</span>
+            <h3>Portfolio Creation</h3>
+            <p>Standout personal and creative portfolios to showcase your skills and projects.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 3,500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Portfolio%20created." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">10</span>
+            <h3>Resume / CV Writing</h3>
+            <p>Clean, modern resumes structured to help you land job interviews.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 800</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Resume%20/%20CV%20Writing." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">11</span>
+            <h3>Editing Services</h3>
+            <p>Professional document, photo, and digital content editing.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 300</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Editing%20Services." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">12</span>
+            <h3>Website Developing</h3>
+            <p>Responsive, custom websites built for businesses, startups, and individuals.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 12,000</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Website%20developed." target="_blank" class="order-mini-btn">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="pricing-note">* Government and embassy statutory fees (e.g., eCitizen passport or visa fees) are paid separately from service processing charges.</p>
+    </div>
+  </section>
+
+  <!-- ==================== TECH & ACCESSORIES SECTION ==================== -->
+  <section id="accessories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gadgets &amp; Electronics</span>
+        <h2>Tech &amp; Accessories</h2>
+        <p>Quality gadgets and electronics available for order with warranty and countrywide delivery</p>
+      </div>
+
+      <div class="catalog-grid">
+        <div class="item-card">
+          <div>
+            <span class="item-number">01</span>
+            <h3>New Model Smartphones</h3>
+            <p>Latest smartphone models with reliable performance and sleek designs.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 11,500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smartphones." target="_blank" class="order-mini-btn">Order</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">02</span>
+            <h3>Laptops</h3>
+            <p>Dependable brand-new &amp; clean Ex-UK laptops for business, school, graphic design, and everyday work.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 18,500</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Laptops." target="_blank" class="order-mini-btn">Order</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">03</span>
+            <h3>Smart Watches</h3>
+            <p>Modern smartwatches for fitness tracking, notifications, and daily style.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 2,200</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smart%20Watches." target="_blank" class="order-mini-btn">Order</a>
+          </div>
+        </div>
+
+        <div class="item-card">
+          <div>
+            <span class="item-number">04</span>
+            <h3>Earpods &amp; Ear Pads</h3>
+            <p>Wireless earpods and comfortable headphones for clear audio on the go.</p>
+          </div>
+          <div class="price-footer">
+            <div class="price-tag"><span>Starting From</span>KES 1,200</div>
+            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Earpods%20/%20Headphones." target="_blank" class="order-mini-btn">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ==================== ABOUT US SECTION ==================== -->
   <section id="about" class="section-padding">
@@ -859,14 +926,13 @@
         <p>Bringing graphic design, web development, government &amp; travel applications, and genuine tech together under one roof.</p>
       </div>
 
-      <!-- Story & Mission/Vision Grid -->
       <div class="about-grid">
         <div class="story-card">
           <h3>Our Story &amp; Background</h3>
           <p>Founded by <strong>Samuel Kathuri</strong>, Samtech Nexus Limited was established to bridge the gap between everyday essential digital services, professional branding, and reliable consumer technology in Kenya.</p>
           <p>We recognized that individuals, students, job seekers, and growing businesses often have to visit multiple places—and deal with unnecessary delays—just to get a graphic designed, a website launched, a KRA iTax return filed, a passport or visa application processed, or a genuine smartphone and laptop delivered.</p>
           <p>At Samtech Nexus Limited, we bring all these solutions together under one trusted roof—serving walk-in clients in the heart of Nairobi while supporting hundreds of remote clients across Kenya and the diaspora 100% online.</p>
-          
+
           <div class="location-highlight">
             <strong><i class="fa-solid fa-location-dot"></i> Nairobi City Office</strong>
             Meru House, Second Floor, Room 108, Nairobi, Kenya
@@ -895,7 +961,6 @@
         </div>
       </div>
 
-      <!-- 3 Core Pillars -->
       <div class="pillars-grid">
         <div class="pillar-card">
           <span class="pillar-badge">Pillar 01 &bull; Creative &amp; Web</span>
@@ -928,7 +993,6 @@
       </div>
 
       <div class="contact-grid">
-        <!-- Left Column: Direct Contact Details -->
         <div class="contact-info-box">
           <h3>Let's Work Together</h3>
           <p>Reach out for quick quotes, document consultations, website projects, or same-day gadget deliveries.</p>
@@ -959,15 +1023,14 @@
             </div>
           </div>
 
-          <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
-             target="_blank" 
-             rel="noopener noreferrer" 
+          <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services."
+             target="_blank"
+             rel="noopener noreferrer"
              class="btn-whatsapp-direct">
             <i class="fa-brands fa-whatsapp" style="font-size: 1.3rem;"></i> Chat Directly on WhatsApp
           </a>
         </div>
 
-        <!-- Right Column: Quick Inquiry Form (Sends straight to WhatsApp) -->
         <div class="contact-form-card">
           <h3>Send a Quick Inquiry</h3>
           <p>Fill in your details below and your message will open directly in our WhatsApp chat for a fast response.</p>
@@ -1006,18 +1069,17 @@
     </div>
   </section>
 
-  <!-- Script to route form submissions straight to 0793963298 on WhatsApp -->
   <script>
     function sendToWhatsApp(event) {
       event.preventDefault();
-      
+
       const name = document.getElementById('clientName').value.trim();
       const service = document.getElementById('serviceSelect').value;
       const message = document.getElementById('clientMessage').value.trim();
-      
+
       const phoneNumber = "254793963298";
       const formattedText = `Hello Samtech Nexus Limited,%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Service/Product:* ${encodeURIComponent(service)}%0A*Details:* ${encodeURIComponent(message)}`;
-      
+
       const whatsappURL = `https://wa.me/${phoneNumber}?text=${formattedText}`;
       window.open(whatsappURL, '_blank');
     }
