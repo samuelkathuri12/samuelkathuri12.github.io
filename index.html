@@ -199,19 +199,106 @@
       <a href="#contact">Contact</a>
     </nav>
   </header>
+  </div>
+<style>
+  /* ==================== HERO SECTION & GOLD BUTTONS ==================== */
+  .hero-section {
+    background: linear-gradient(135deg, #0b1120 0%, #0f172a 100%);
+    color: #f8fafc;
+    padding: 100px 20px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+    position: relative;
+  }
 
-  <!-- Hero Section -->
-  <div class="hero">
+  .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2; /* Ensures buttons sit above any background overlays */
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    color: #ffffff;
+  }
+
+  .hero-content p {
+    font-size: 1.15rem;
+    color: #cbd5e1;
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+
+  .hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* Gold Framed Button Styling */
+  .btn-gold-frame {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #D4AF37;                  /* Rich Metallic Gold Text */
+    border: 2px solid #D4AF37;       /* Crisp Gold Frame */
+    background-color: rgba(212, 175, 55, 0.06);
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn-gold-frame:hover {
+    background-color: #D4AF37;       /* Fills with Gold on Hover */
+    color: #0b1120;                  /* Deep Navy Text on Hover for High Contrast */
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 600px) {
+    .hero-content h1 {
+      font-size: 2.1rem;
+    }
+    .btn-gold-frame {
+      width: 100%;
+    }
+  }
+</style>
+
+<!-- ==================== HERO HTML ==================== -->
+<section class="hero-section">
+  <div class="hero-content">
     <h1>SAMTECH NEXUS LIMITED</h1>
     <p>Your trusted hub for graphic design, online government &amp; travel applications, web development, and modern smart devices.</p>
-  <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
-   target="_blank" 
-   rel="noopener noreferrer" 
-   class="your-existing-button-class">
-   Chat on WhatsApp
-</a>
-  </div>
 
+    <div class="hero-buttons">
+      <!-- Fixed WhatsApp Button in Gold Frame -->
+      <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="btn-gold-frame">
+        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+
+      <!-- Explore Services Button in Gold Frame -->
+      <a href="#services" class="btn-gold-frame">
+        Explore Services <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </div>
+  </div>
+</section>
   <!-- Our Services -->
   <section id="services">
     <div class="section-header">
