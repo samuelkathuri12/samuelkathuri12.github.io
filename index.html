@@ -15,8 +15,6 @@
       --gold-tint: rgba(212, 175, 55, 0.08);
       --whatsapp: #25D366;
       --whatsapp-hover: #1ebe5d;
-      --accent: #3b82f6;
-      --accent-hover: #2563eb;
       --text-white: #f8fafc;
       --text-light: #cbd5e1;
       --text-muted: #94a3b8;
@@ -330,9 +328,84 @@
       color: var(--text-muted);
     }
 
+    /* ==================== EVIDENCE / GALLERY SECTION ==================== */
+    #evidence {
+      background-color: var(--navy-main);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 26px;
+    }
+
+    .evidence-card {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .evidence-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .evidence-img-wrap {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      background-color: var(--navy-dark);
+    }
+
+    .evidence-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .evidence-card:hover .evidence-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .evidence-category {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(11, 17, 32, 0.88);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    .evidence-body {
+      padding: 22px;
+    }
+
+    .evidence-body h3 {
+      font-size: 1.15rem;
+      color: var(--text-white);
+      margin-bottom: 8px;
+    }
+
+    .evidence-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
     /* ==================== ABOUT US SECTION ==================== */
     #about {
-      background-color: var(--navy-main);
+      background-color: var(--navy-dark);
       border-bottom: 1px solid var(--border);
     }
 
@@ -444,13 +517,25 @@
     }
 
     .pillar-card {
-      padding: 30px;
+      overflow: hidden;
       transition: transform 0.25s ease, border-color 0.25s ease;
     }
 
     .pillar-card:hover {
       transform: translateY(-5px);
       border-color: var(--gold);
+    }
+
+    .pillar-photo {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pillar-content {
+      padding: 26px 28px 30px;
     }
 
     .pillar-badge {
@@ -476,7 +561,7 @@
 
     /* ==================== CONTACT US SECTION ==================== */
     #contact {
-      background-color: var(--navy-dark);
+      background-color: var(--navy-main);
     }
 
     .contact-grid {
@@ -670,6 +755,7 @@
       <ul class="nav-links">
         <li><a href="#services">Services</a></li>
         <li><a href="#accessories">Accessories</a></li>
+        <li><a href="#evidence">Our Work</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -917,6 +1003,91 @@
     </div>
   </section>
 
+  <!-- ==================== EVIDENCE & PORTFOLIO SHOWCASE ==================== -->
+  <section id="evidence" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proof of Work &amp; Deliveries</span>
+        <h2>What We Do in Action</h2>
+        <p>A glimpse into our graphic design studio, web engineering, online documentation desk, and genuine tech supply.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Evidence 1: Graphic Design & Branding -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Graphic Design</span>
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Graphic Design Flyers, Posters and Brand Identity">
+          </div>
+          <div class="evidence-body">
+            <h3>Flyers, Posters &amp; Print Branding</h3>
+            <p>High-resolution promotional posters, event flyers, wedding invitations, and corporate business cards crafted for clients across Kenya.</p>
+          </div>
+        </div>
+
+        <!-- Evidence 2: Website Development -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Web Development</span>
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" alt="Responsive Website and Portfolio Development">
+          </div>
+          <div class="evidence-body">
+            <h3>Responsive Websites &amp; Portfolios</h3>
+            <p>Modern, mobile-ready websites and interactive personal portfolios built for businesses, startups, and professionals.</p>
+          </div>
+        </div>
+
+        <!-- Evidence 3: Passport, Visa & Green Card Support -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Travel &amp; eCitizen</span>
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" alt="Passport, Visa and Travel Documentation Desk">
+          </div>
+          <div class="evidence-body">
+            <h3>Passport, Visa &amp; Green Card Desk</h3>
+            <p>Accurate online eCitizen passport appointments, embassy visa forms, Diversity Visa entries, and KRA iTax compliance.</p>
+          </div>
+        </div>
+
+        <!-- Evidence 4: Laptops & Workstations -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Tested Laptops</span>
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="Clean Ex-UK and Brand New Laptops">
+          </div>
+          <div class="evidence-body">
+            <h3>Business &amp; Student Laptops</h3>
+            <p>Quality-tested brand-new and clean Ex-UK laptops ready for office work, university coursework, and graphic design.</p>
+          </div>
+        </div>
+
+        <!-- Evidence 5: Smartphones -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Smartphones</span>
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Latest Model Smartphones">
+          </div>
+          <div class="evidence-body">
+            <h3>Latest Model Smartphones</h3>
+            <p>Genuine boxed smartphones with warranty and same-day Nairobi CBD dispatch or secure countrywide parcel delivery.</p>
+          </div>
+        </div>
+
+        <!-- Evidence 6: Smartwatches & Earpods -->
+        <div class="evidence-card">
+          <div class="evidence-img-wrap">
+            <span class="evidence-category">Smart Accessories</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Wireless Headphones, Earpods and Smartwatches">
+          </div>
+          <div class="evidence-body">
+            <h3>Smartwatches, Earpods &amp; Audio</h3>
+            <p>Sleek fitness smartwatches, wireless earpods, and noise-isolating headphones for everyday convenience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== ABOUT US SECTION ==================== -->
   <section id="about" class="section-padding">
     <div class="container">
@@ -963,21 +1134,30 @@
 
       <div class="pillars-grid">
         <div class="pillar-card">
-          <span class="pillar-badge">Pillar 01 &bull; Creative &amp; Web</span>
-          <h3>Brand Identity &amp; Web Solutions</h3>
-          <p>We help startups, corporates, and events stand out with high-impact flyers, posters, business cards, invitation cards, CVs, personal portfolios, and responsive websites tailored to convert visitors into customers.</p>
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80" alt="Creative Graphic and Web Design" class="pillar-photo">
+          <div class="pillar-content">
+            <span class="pillar-badge">Pillar 01 &bull; Creative &amp; Web</span>
+            <h3>Brand Identity &amp; Web Solutions</h3>
+            <p>We help startups, corporates, and events stand out with high-impact flyers, posters, business cards, invitation cards, CVs, personal portfolios, and responsive websites tailored to convert visitors into customers.</p>
+          </div>
         </div>
 
         <div class="pillar-card">
-          <span class="pillar-badge">Pillar 02 &bull; Compliance &amp; Travel</span>
-          <h3>Confidential Documentation Support</h3>
-          <p>Handling KRA PINs, iTax updates, eCitizen passport bookings, visa applications, and Green Card entries requires extreme precision. We treat your personal credentials and documents with strict privacy and zero shortcuts.</p>
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Confidential Documentation Support" class="pillar-photo">
+          <div class="pillar-content">
+            <span class="pillar-badge">Pillar 02 &bull; Compliance &amp; Travel</span>
+            <h3>Confidential Documentation Support</h3>
+            <p>Handling KRA PINs, iTax updates, eCitizen passport bookings, visa applications, and Green Card entries requires extreme precision. We treat your personal credentials and documents with strict privacy and zero shortcuts.</p>
+          </div>
         </div>
 
         <div class="pillar-card">
-          <span class="pillar-badge">Pillar 03 &bull; Genuine Tech</span>
-          <h3>Tested Smartphones &amp; Laptops</h3>
-          <p>We supply brand-new and clean Ex-UK laptops, latest-model smartphones, smartwatches, and wireless audio gear at fair Kenyan market prices—backed by warranty and delivered safely to your doorstep anywhere in Kenya.</p>
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Genuine Tech and Devices" class="pillar-photo">
+          <div class="pillar-content">
+            <span class="pillar-badge">Pillar 03 &bull; Genuine Tech</span>
+            <h3>Tested Smartphones &amp; Laptops</h3>
+            <p>We supply brand-new and clean Ex-UK laptops, latest-model smartphones, smartwatches, and wireless audio gear at fair Kenyan market prices—backed by warranty and delivered safely to your doorstep anywhere in Kenya.</p>
+          </div>
         </div>
       </div>
     </div>
