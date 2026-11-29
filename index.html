@@ -334,15 +334,18 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     :root {
-      --primary: #0f172a;       /* Deep Navy */
-      --accent: #2563eb;        /* Tech Blue */
-      --accent-hover: #1d4ed8;
+      --navy-dark: #0b1120;      /* Deepest Navy Background */
+      --navy-main: #0f172a;      /* Primary Navy Background */
+      --navy-card: #1e293b;      /* Elevated Card Navy */
+      --navy-input: #0f172a;     /* Form Input Background */
+      --accent: #3b82f6;         /* Bright Tech Blue */
+      --accent-hover: #2563eb;
       --whatsapp: #25D366;
       --whatsapp-hover: #1ebe5d;
-      --bg-light: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
+      --text-white: #f8fafc;
+      --text-light: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: #334155;
       --radius: 12px;
     }
 
@@ -354,9 +357,9 @@
     }
 
     body {
-      color: var(--text-dark);
+      color: var(--text-light);
       line-height: 1.6;
-      background-color: #ffffff;
+      background-color: var(--navy-main);
     }
 
     .container {
@@ -377,8 +380,9 @@
 
     .section-tag {
       display: inline-block;
-      background: #eff6ff;
-      color: var(--accent);
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      border: 1px solid rgba(59, 130, 246, 0.3);
       font-weight: 700;
       font-size: 0.85rem;
       letter-spacing: 1px;
@@ -390,7 +394,7 @@
 
     .section-header h2 {
       font-size: 2.2rem;
-      color: var(--primary);
+      color: var(--text-white);
       margin-bottom: 14px;
       line-height: 1.25;
     }
@@ -402,7 +406,7 @@
 
     /* ==================== ABOUT US SECTION ==================== */
     #about {
-      background-color: var(--bg-light);
+      background-color: var(--navy-dark);
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
@@ -415,36 +419,44 @@
       align-items: start;
     }
 
-    .story-card, .mv-card {
-      background: #ffffff;
-      padding: 35px;
+    .story-card, .mv-item, .pillar-card, .contact-info-box, .contact-form-card {
+      background: var(--navy-card);
       border-radius: var(--radius);
       border: 1px solid var(--border);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .story-card {
+      padding: 35px;
     }
 
     .story-card h3 {
       font-size: 1.5rem;
-      color: var(--primary);
+      color: var(--text-white);
       margin-bottom: 16px;
     }
 
     .story-card p {
       margin-bottom: 16px;
-      color: var(--text-dark);
+      color: var(--text-light);
+    }
+
+    .story-card strong {
+      color: var(--text-white);
     }
 
     .location-highlight {
       margin-top: 24px;
       padding: 18px;
-      background: #f1f5f9;
+      background: rgba(15, 23, 42, 0.7);
       border-left: 4px solid var(--accent);
       border-radius: 6px;
       font-size: 0.95rem;
+      color: var(--text-light);
     }
 
     .location-highlight strong {
-      color: var(--primary);
+      color: #60a5fa;
       display: block;
       margin-bottom: 6px;
     }
@@ -456,15 +468,11 @@
     }
 
     .mv-item {
-      background: #ffffff;
       padding: 25px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
     }
 
     .mv-item h4 {
-      color: var(--primary);
+      color: var(--text-white);
       font-size: 1.15rem;
       margin-bottom: 8px;
       display: flex;
@@ -473,7 +481,12 @@
     }
 
     .mv-item h4 i {
-      color: var(--accent);
+      color: #60a5fa;
+    }
+
+    .mv-item p {
+      color: var(--text-light);
+      font-size: 0.95rem;
     }
 
     .reach-list {
@@ -487,10 +500,15 @@
       display: flex;
       align-items: flex-start;
       gap: 10px;
+      color: var(--text-light);
+    }
+
+    .reach-list strong {
+      color: var(--text-white);
     }
 
     .reach-list i {
-      color: var(--accent);
+      color: #60a5fa;
       margin-top: 4px;
     }
 
@@ -502,22 +520,19 @@
     }
 
     .pillar-card {
-      background: #ffffff;
       padding: 30px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease;
     }
 
     .pillar-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+      border-color: var(--accent);
     }
 
     .pillar-badge {
       font-size: 0.78rem;
       font-weight: 700;
-      color: var(--accent);
+      color: #60a5fa;
       letter-spacing: 0.8px;
       text-transform: uppercase;
       margin-bottom: 10px;
@@ -526,7 +541,7 @@
 
     .pillar-card h3 {
       font-size: 1.25rem;
-      color: var(--primary);
+      color: var(--text-white);
       margin-bottom: 12px;
     }
 
@@ -536,6 +551,10 @@
     }
 
     /* ==================== CONTACT US SECTION ==================== */
+    #contact {
+      background-color: var(--navy-main);
+    }
+
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1.15fr;
@@ -544,19 +563,18 @@
     }
 
     .contact-info-box {
-      background: var(--primary);
-      color: #ffffff;
       padding: 40px;
-      border-radius: var(--radius);
+      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
     }
 
     .contact-info-box h3 {
       font-size: 1.6rem;
+      color: var(--text-white);
       margin-bottom: 12px;
     }
 
     .contact-info-box > p {
-      color: #cbd5e1;
+      color: var(--text-muted);
       margin-bottom: 30px;
       font-size: 0.95rem;
     }
@@ -577,7 +595,8 @@
     .method-icon {
       width: 44px;
       height: 44px;
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.3);
       border-radius: 10px;
       display: flex;
       align-items: center;
@@ -589,16 +608,18 @@
 
     .method-details h4 {
       font-size: 1rem;
+      color: var(--text-white);
       margin-bottom: 3px;
     }
 
     .method-details a, .method-details p {
-      color: #e2e8f0;
+      color: var(--text-light);
       text-decoration: none;
       font-size: 0.95rem;
     }
 
     .method-details a:hover {
+      color: #60a5fa;
       text-decoration: underline;
     }
 
@@ -624,16 +645,12 @@
 
     /* Contact Form */
     .contact-form-card {
-      background: #ffffff;
       padding: 40px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     }
 
     .contact-form-card h3 {
       font-size: 1.5rem;
-      color: var(--primary);
+      color: var(--text-white);
       margin-bottom: 8px;
     }
 
@@ -652,16 +669,22 @@
       font-weight: 600;
       font-size: 0.9rem;
       margin-bottom: 6px;
-      color: var(--primary);
+      color: var(--text-light);
     }
 
     .form-control {
       width: 100%;
       padding: 12px 14px;
+      background-color: var(--navy-input);
+      color: var(--text-white);
       border: 1px solid var(--border);
       border-radius: 8px;
       font-size: 0.95rem;
       transition: border-color 0.2s;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
     }
 
     .form-control:focus {
