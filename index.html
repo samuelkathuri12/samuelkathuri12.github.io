@@ -201,7 +201,8 @@
   </header>
   </div>
 <style>
-  /* ==================== HERO SECTION & GOLD BUTTONS ==================== */
+<style>
+  /* ==================== HERO SECTION ==================== */
   .hero-section {
     background: linear-gradient(135deg, #0b1120 0%, #0f172a 100%);
     color: #f8fafc;
@@ -215,7 +216,7 @@
     max-width: 800px;
     margin: 0 auto;
     position: relative;
-    z-index: 2; /* Ensures buttons sit above any background overlays */
+    z-index: 2;
   }
 
   .hero-content h1 {
@@ -223,7 +224,7 @@
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 16px;
-    color: #ffffff;
+    color: #D4AF37; /* Metallic Gold Title */
   }
 
   .hero-content p {
@@ -241,7 +242,33 @@
     flex-wrap: wrap;
   }
 
-  /* Gold Framed Button Styling */
+  /* WhatsApp Green Button */
+  .btn-whatsapp-hero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #25D366;      /* Official WhatsApp Green */
+    border: 2px solid #25D366;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn-whatsapp-hero:hover {
+    background-color: #1ebe5d;
+    border-color: #1ebe5d;
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.45);
+    transform: translateY(-2px);
+  }
+
+  /* Gold Framed Button (Explore Services) */
   .btn-gold-frame {
     display: inline-flex;
     align-items: center;
@@ -251,7 +278,7 @@
     font-size: 1rem;
     font-weight: 700;
     text-decoration: none;
-    color: #D4AF37;                  /* Rich Metallic Gold Text */
+    color: #D4AF37;                  /* Metallic Gold Text */
     border: 2px solid #D4AF37;       /* Crisp Gold Frame */
     background-color: rgba(212, 175, 55, 0.06);
     border-radius: 8px;
@@ -261,8 +288,8 @@
   }
 
   .btn-gold-frame:hover {
-    background-color: #D4AF37;       /* Fills with Gold on Hover */
-    color: #0b1120;                  /* Deep Navy Text on Hover for High Contrast */
+    background-color: #D4AF37;
+    color: #0b1120;
     box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
     transform: translateY(-2px);
   }
@@ -271,6 +298,7 @@
     .hero-content h1 {
       font-size: 2.1rem;
     }
+    .btn-whatsapp-hero,
     .btn-gold-frame {
       width: 100%;
     }
@@ -284,15 +312,15 @@
     <p>Your trusted hub for graphic design, online government &amp; travel applications, web development, and modern smart devices.</p>
 
     <div class="hero-buttons">
-      <!-- Fixed WhatsApp Button in Gold Frame -->
+      <!-- WhatsApp Green Button -->
       <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
          target="_blank" 
          rel="noopener noreferrer" 
-         class="btn-gold-frame">
-        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+         class="btn-whatsapp-hero">
+        <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Chat on WhatsApp
       </a>
 
-      <!-- Explore Services Button in Gold Frame -->
+      <!-- Gold-Framed Explore Services Button -->
       <a href="#services" class="btn-gold-frame">
         Explore Services <i class="fa-solid fa-arrow-down"></i>
       </a>
