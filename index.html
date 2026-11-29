@@ -324,61 +324,562 @@
     </div>
   </section>
 
-  <!-- About Us (Detailed & Informative) -->
-  <section id="about" class="alt-bg">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samtech Nexus Limited - About & Contact</title>
+  <!-- Font Awesome for clean icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #0f172a;       /* Deep Navy */
+      --accent: #2563eb;        /* Tech Blue */
+      --accent-hover: #1d4ed8;
+      --whatsapp: #25D366;
+      --whatsapp-hover: #1ebe5d;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      color: var(--text-dark);
+      line-height: 1.6;
+      background-color: #ffffff;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section-padding {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 50px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: 2.2rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      line-height: 1.25;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* ==================== ABOUT US SECTION ==================== */
+    #about {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      margin-bottom: 60px;
+      align-items: start;
+    }
+
+    .story-card, .mv-card {
+      background: #ffffff;
+      padding: 35px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .story-card h3 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .story-card p {
+      margin-bottom: 16px;
+      color: var(--text-dark);
+    }
+
+    .location-highlight {
+      margin-top: 24px;
+      padding: 18px;
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    .location-highlight strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .mv-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .mv-item {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .mv-item h4 {
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mv-item h4 i {
+      color: var(--accent);
+    }
+
+    .reach-list {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .reach-list li {
+      padding: 6px 0;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .reach-list i {
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    /* 3 Pillars Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .pillar-card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+    }
+
+    .pillar-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .pillar-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* ==================== CONTACT US SECTION ==================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-info-box {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 40px;
+      border-radius: var(--radius);
+    }
+
+    .contact-info-box h3 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-info-box > p {
+      color: #cbd5e1;
+      margin-bottom: 30px;
+      font-size: 0.95rem;
+    }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-bottom: 32px;
+    }
+
+    .method-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .method-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #60a5fa;
+      flex-shrink: 0;
+    }
+
+    .method-details h4 {
+      font-size: 1rem;
+      margin-bottom: 3px;
+    }
+
+    .method-details a, .method-details p {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .method-details a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-whatsapp-direct {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px 20px;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .btn-whatsapp-direct:hover {
+      background-color: var(--whatsapp-hover);
+    }
+
+    /* Contact Form */
+    .contact-form-card {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .contact-form-card h3 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .contact-form-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px;
+      background-color: var(--accent);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 960px) {
+      .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== ABOUT US SECTION ==================== -->
+  <section id="about" class="section-padding">
     <div class="container">
       <div class="section-header">
-        <h2>About Samtech Nexus Limited</h2>
-        <p>Your Trusted Partner in Digital Innovation, Essential Documentation &amp; Modern Smart Devices</p>
+        <span class="section-tag">About Samtech Nexus Limited</span>
+        <h2>Your Trusted Partner in Digital Innovation, Essential Documentation &amp; Modern Smart Devices</h2>
+        <p>Bringing graphic design, web development, government &amp; travel applications, and genuine tech together under one roof.</p>
       </div>
 
-      <!-- Top Row: Company Story & Mission -->
-      <div class="grid-2" style="margin-bottom: 1.75rem;">
-        <div class="info-box">
+      <!-- Story & Mission/Vision Grid -->
+      <div class="about-grid">
+        <div class="story-card">
           <h3>Our Story &amp; Background</h3>
-          <p>Founded by <strong>Samuel Kathuri</strong>, <strong>Samtech Nexus Limited</strong> was established to bridge the gap between everyday essential digital services, professional branding, and reliable consumer technology in Kenya.</p>
+          <p>Founded by <strong>Samuel Kathuri</strong>, Samtech Nexus Limited was established to bridge the gap between everyday essential digital services, professional branding, and reliable consumer technology in Kenya.</p>
           <p>We recognized that individuals, students, job seekers, and growing businesses often have to visit multiple places—and deal with unnecessary delays—just to get a graphic designed, a website launched, a KRA iTax return filed, a passport or visa application processed, or a genuine smartphone and laptop delivered.</p>
-          <p>At Samtech Nexus Limited, we bring all these solutions together under one trusted roof. From our physical office at <strong>Nairobi, Meru House, Second Floor, Room 108</strong>, we serve walk-in clients in the heart of the city while supporting hundreds of remote clients across Kenya and the diaspora <strong>100% online</strong>.</p>
+          <p>At Samtech Nexus Limited, we bring all these solutions together under one trusted roof—serving walk-in clients in the heart of Nairobi while supporting hundreds of remote clients across Kenya and the diaspora 100% online.</p>
+          
+          <div class="location-highlight">
+            <strong><i class="fa-solid fa-location-dot"></i> Nairobi City Office</strong>
+            Meru House, Second Floor, Room 108, Nairobi, Kenya
+          </div>
         </div>
 
-        <div class="info-box">
-          <h3>Our Mission, Vision &amp; Values</h3>
-          <p><strong>Our Mission:</strong> To empower individuals, entrepreneurs, and organizations with fast, accurate, and affordable digital solutions, seamless government and travel application support, and genuine modern electronics.</p>
-          <p><strong>Our Vision:</strong> To become Kenya's most dependable one-stop digital and technology hub known for integrity, speed, and customer satisfaction.</p>
-          <div class="location-callout">
-            <strong>Physical Office &amp; Nationwide Reach:</strong><br />
-            &bull; <strong>Walk-In Office:</strong> Nairobi, Meru House, Second Floor, Room 108<br />
-            &bull; <strong>Online Desk:</strong> 100% remote processing via WhatsApp &amp; Email<br />
-            &bull; <strong>Tech Logistics:</strong> Same-day Nairobi dispatch &amp; secure countrywide parcel delivery
+        <div class="mv-stack">
+          <div class="mv-item">
+            <h4><i class="fa-solid fa-bullseye"></i> Our Mission</h4>
+            <p>To empower individuals, entrepreneurs, and organizations with fast, accurate, and affordable digital solutions, seamless government and travel application support, and genuine modern electronics.</p>
+          </div>
+
+          <div class="mv-item">
+            <h4><i class="fa-solid fa-eye"></i> Our Vision</h4>
+            <p>To become Kenya's most dependable one-stop digital and technology hub known for integrity, speed, and customer satisfaction.</p>
+          </div>
+
+          <div class="mv-item">
+            <h4><i class="fa-solid fa-truck-fast"></i> Physical Office &amp; Nationwide Reach</h4>
+            <ul class="reach-list">
+              <li><i class="fa-solid fa-building"></i> <span><strong>Walk-In Office:</strong> Nairobi, Meru House, 2nd Floor, Room 108</span></li>
+              <li><i class="fa-solid fa-globe"></i> <span><strong>Online Desk:</strong> 100% remote processing via WhatsApp &amp; Email</span></li>
+              <li><i class="fa-solid fa-box"></i> <span><strong>Tech Logistics:</strong> Same-day Nairobi dispatch &amp; secure countrywide delivery</span></li>
+            </ul>
           </div>
         </div>
       </div>
 
-      <!-- Bottom Row: 3 Core Pillars & Commitment -->
-      <div class="grid">
-        <div class="card">
-          <div>
-            <span class="num">PILLAR 01 &bull; CREATIVE &amp; WEB</span>
-            <h3>Brand Identity &amp; Web Solutions</h3>
-            <p>We help startups, corporates, and events stand out with high-impact flyers, posters, business cards, invitation cards, CVs, personal portfolios, and responsive websites tailored to convert visitors into customers.</p>
-          </div>
+      <!-- 3 Core Pillars -->
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <span class="pillar-badge">Pillar 01 &bull; Creative &amp; Web</span>
+          <h3>Brand Identity &amp; Web Solutions</h3>
+          <p>We help startups, corporates, and events stand out with high-impact flyers, posters, business cards, invitation cards, CVs, personal portfolios, and responsive websites tailored to convert visitors into customers.</p>
         </div>
 
-        <div class="card">
-          <div>
-            <span class="num">PILLAR 02 &bull; COMPLIANCE &amp; TRAVEL</span>
-            <h3>Confidential Documentation Support</h3>
-            <p>Handling KRA PINs, iTax updates, eCitizen passport bookings, visa applications, and Green Card entries requires extreme precision. We treat your personal credentials and documents with strict privacy and zero shortcuts.</p>
-          </div>
+        <div class="pillar-card">
+          <span class="pillar-badge">Pillar 02 &bull; Compliance &amp; Travel</span>
+          <h3>Confidential Documentation Support</h3>
+          <p>Handling KRA PINs, iTax updates, eCitizen passport bookings, visa applications, and Green Card entries requires extreme precision. We treat your personal credentials and documents with strict privacy and zero shortcuts.</p>
         </div>
 
-        <div class="card">
-          <div>
-            <span class="num">PILLAR 03 &bull; GENUINE TECH</span>
-            <h3>Tested Smartphones &amp; Laptops</h3>
-            <p>We supply brand-new and clean Ex-UK laptops, latest-model smartphones, smartwatches, and wireless audio gear at fair Kenyan market prices—backed by warranty and delivered safely to your doorstep anywhere in Kenya.</p>
-          </div>
+        <div class="pillar-card">
+          <span class="pillar-badge">Pillar 03 &bull; Genuine Tech</span>
+          <h3>Tested Smartphones &amp; Laptops</h3>
+          <p>We supply brand-new and clean Ex-UK laptops, latest-model smartphones, smartwatches, and wireless audio gear at fair Kenyan market prices—backed by warranty and delivered safely to your doorstep anywhere in Kenya.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- ==================== CONTACT US SECTION ==================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact Samtech Nexus Limited</h2>
+        <p>Visit our Nairobi CBD office or message us directly on WhatsApp for instant service and device orders.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left Column: Direct Contact Details -->
+        <div class="contact-info-box">
+          <h3>Let's Work Together</h3>
+          <p>Reach out for quick quotes, document consultations, website projects, or same-day gadget deliveries.</p>
+
+          <div class="contact-methods">
+            <div class="method-item">
+              <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="method-details">
+                <h4>Phone &amp; WhatsApp</h4>
+                <a href="tel:+254793963298">0793 963 298</a>
+              </div>
+            </div>
+
+            <div class="method-item">
+              <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="method-details">
+                <h4>Walk-In Office Location</h4>
+                <p>Meru House, 2nd Floor, Room 108<br>Nairobi CBD, Kenya</p>
+              </div>
+            </div>
+
+            <div class="method-item">
+              <div class="method-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="method-details">
+                <h4>Working Hours</h4>
+                <p>Mon – Sat: 8:00 AM – 6:30 PM<br>Online WhatsApp Desk: 24/7 Inquiries</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus%20Limited,%20I%20would%20like%20to%20inquire%20about%20your%20services." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn-whatsapp-direct">
+            <i class="fa-brands fa-whatsapp" style="font-size: 1.3rem;"></i> Chat Directly on WhatsApp
+          </a>
+        </div>
+
+        <!-- Right Column: Quick Inquiry Form (Sends straight to WhatsApp) -->
+        <div class="contact-form-card">
+          <h3>Send a Quick Inquiry</h3>
+          <p>Fill in your details below and your message will open directly in our WhatsApp chat for a fast response.</p>
+
+          <form id="whatsappForm" onsubmit="sendToWhatsApp(event)">
+            <div class="form-group">
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" class="form-control" placeholder="e.g., Jane Mwangi" required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceSelect">Service or Product Needed</label>
+              <select id="serviceSelect" class="form-control" required>
+                <option value="" disabled selected>-- Select a Service or Device --</option>
+                <option value="Graphic Design (Flyer/Poster/Card)">Graphic Design (Flyer / Poster / Business &amp; Invitation Card)</option>
+                <option value="Website Development / Portfolio">Website Development / Portfolio Creation</option>
+                <option value="CV / Resume Writing & Editing">CV / Resume Writing &amp; Document Editing</option>
+                <option value="Passport / Visa / Green Card Application">Passport / Visa / Green Card Application</option>
+                <option value="KRA PIN & iTax Services">KRA PIN &amp; iTax Services</option>
+                <option value="Smartphones / Laptops / Accessories">Order Smartphones, Laptops, Smartwatches or Earpods</option>
+                <option value="General Inquiry">Other / General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage">Project or Order Details</label>
+              <textarea id="clientMessage" class="form-control" placeholder="Briefly describe what you need..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <i class="fa-brands fa-whatsapp"></i> Send Inquiry via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Script to route form submissions straight to 0793963298 on WhatsApp -->
+  <script>
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('clientName').value.trim();
+      const service = document.getElementById('serviceSelect').value;
+      const message = document.getElementById('clientMessage').value.trim();
+      
+      const phoneNumber = "254793963298";
+      const formattedText = `Hello Samtech Nexus Limited,%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Service/Product:* ${encodeURIComponent(service)}%0A*Details:* ${encodeURIComponent(message)}`;
+      
+      const whatsappURL = `https://wa.me/${phoneNumber}?text=${formattedText}`;
+      window.open(whatsappURL, '_blank');
+    }
+  </script>
+
+</body>
+</html>
