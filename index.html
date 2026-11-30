@@ -232,7 +232,7 @@
 
     .catalog-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 24px;
     }
 
@@ -284,24 +284,35 @@
       padding-top: 14px;
       margin-top: auto;
       display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .price-row {
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
     }
 
     .price-tag {
-      font-size: 0.95rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--gold);
     }
 
     .price-tag span {
       display: block;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 500;
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.5px;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
     }
 
     .order-mini-btn {
@@ -309,15 +320,40 @@
       font-weight: 600;
       color: var(--whatsapp);
       text-decoration: none;
-      padding: 6px 12px;
+      padding: 8px 10px;
       border: 1px solid rgba(37, 211, 102, 0.45);
       border-radius: 6px;
       transition: all 0.2s ease;
-      white-space: nowrap;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
     }
 
     .order-mini-btn:hover {
       background-color: var(--whatsapp);
+      color: var(--navy-dark);
+    }
+
+    .pay-mini-btn {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold);
+      background-color: rgba(212, 175, 55, 0.1);
+      padding: 8px 10px;
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      border-radius: 6px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .pay-mini-btn:hover {
+      background-color: var(--gold);
       color: var(--navy-dark);
     }
 
@@ -326,6 +362,194 @@
       margin-top: 32px;
       font-size: 0.88rem;
       color: var(--text-muted);
+    }
+
+    /* ==================== PAYMENT MODAL ==================== */
+    .payment-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 10, 20, 0.85);
+      backdrop-filter: blur(5px);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .payment-modal-overlay.active {
+      display: flex;
+    }
+
+    .payment-modal {
+      background: var(--navy-card);
+      border: 1px solid var(--gold);
+      border-radius: 14px;
+      max-width: 490px;
+      width: 100%;
+      padding: 28px;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      animation: modalFadeIn 0.2s ease;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      color: var(--gold);
+    }
+
+    .modal-header {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header span {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .modal-header h3 {
+      color: var(--text-white);
+      font-size: 1.3rem;
+      margin-top: 4px;
+    }
+
+    .modal-header p {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .pay-option-box {
+      background: var(--navy-dark);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .pay-option-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+
+    .pay-option-title {
+      font-weight: 700;
+      color: var(--text-white);
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pay-option-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .pay-code-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-top: 6px;
+    }
+
+    .pay-code-value {
+      font-family: monospace;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.4px;
+      word-break: break-all;
+    }
+
+    .copy-btn {
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      background: var(--gold);
+      color: var(--navy-dark);
+    }
+
+    .btn-paypal-pay {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background: #0070ba;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    .btn-paypal-pay:hover {
+      background: #005ea6;
+    }
+
+    .btn-confirm-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px;
+      margin-top: 16px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn-confirm-wa:hover {
+      background: var(--whatsapp-hover);
     }
 
     /* ==================== EVIDENCE / GALLERY SECTION ==================== */
@@ -793,6 +1017,7 @@
       </div>
 
       <div class="catalog-grid">
+        <!-- 01 -->
         <div class="item-card">
           <div>
             <span class="item-number">01</span>
@@ -800,11 +1025,17 @@
             <p>Eye-catching promotional flyers tailored for businesses, events, and campaigns.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Flyer%20Designing." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Flyer%20Designing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Flyer Designing', 'KES 500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 02 -->
         <div class="item-card">
           <div>
             <span class="item-number">02</span>
@@ -812,11 +1043,17 @@
             <p>High-resolution digital and print-ready posters that capture attention.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 700</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Poster%20Designing." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 700</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Poster%20Designing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Poster Designing', 'KES 700')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 03 -->
         <div class="item-card">
           <div>
             <span class="item-number">03</span>
@@ -824,11 +1061,17 @@
             <p>Custom digital and printable invitations for weddings, graduations, and corporate events.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 600</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Invitation%20Cards." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 600</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Invitation%20Cards." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Invitation Cards', 'KES 600')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 04 -->
         <div class="item-card">
           <div>
             <span class="item-number">04</span>
@@ -836,11 +1079,17 @@
             <p>Professional, modern business card designs to elevate your brand identity.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Design / Print</span>KES 500 – 2,500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20order%20Business%20Cards." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Design / Print</span>KES 500 – 2,500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Business%20Cards." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Business Cards', 'KES 500 – 2,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 05 -->
         <div class="item-card">
           <div>
             <span class="item-number">05</span>
@@ -848,11 +1097,17 @@
             <p>Guided, accurate assistance with your Diversity Visa (Green Card) entry.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Service Fee</span>KES 500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20assistance%20with%20Green%20Card%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Service Fee</span>KES 500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20assistance%20with%20Green%20Card%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Green Card Application', 'KES 500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 06 -->
         <div class="item-card">
           <div>
             <span class="item-number">06</span>
@@ -860,11 +1115,17 @@
             <p>Hassle-free online passport application booking and documentation support.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Service Fee</span>KES 1,000</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Passport%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Service Fee</span>KES 1,000</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Passport%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Passport Application', 'KES 1,000')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 07 -->
         <div class="item-card">
           <div>
             <span class="item-number">07</span>
@@ -872,11 +1133,17 @@
             <p>Step-by-step online visa form processing and document preparation.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 2,500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Visa%20Application." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 2,500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Visa%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Visa Application', 'KES 2,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 08 -->
         <div class="item-card">
           <div>
             <span class="item-number">08</span>
@@ -884,11 +1151,17 @@
             <p>Quick KRA PIN registration, retrieval, and iTax profile updates.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 200</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20KRA%20PIN%20Services." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 200</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20KRA%20PIN%20Services." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('KRA PIN Services', 'KES 200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 09 -->
         <div class="item-card">
           <div>
             <span class="item-number">09</span>
@@ -896,11 +1169,17 @@
             <p>Standout personal and creative portfolios to showcase your skills and projects.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 3,500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Portfolio%20created." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 3,500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Portfolio%20created." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Portfolio Creation', 'KES 3,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 10 -->
         <div class="item-card">
           <div>
             <span class="item-number">10</span>
@@ -908,11 +1187,17 @@
             <p>Clean, modern resumes structured to help you land job interviews.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 800</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Resume%20/%20CV%20Writing." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 800</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Resume%20/%20CV%20Writing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Resume / CV Writing', 'KES 800')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 11 -->
         <div class="item-card">
           <div>
             <span class="item-number">11</span>
@@ -920,11 +1205,17 @@
             <p>Professional document, photo, and digital content editing.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 300</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Editing%20Services." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 300</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Editing%20Services." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Editing Services', 'KES 300')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 12 -->
         <div class="item-card">
           <div>
             <span class="item-number">12</span>
@@ -932,8 +1223,13 @@
             <p>Responsive, custom websites built for businesses, startups, and individuals.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 12,000</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Website%20developed." target="_blank" class="order-mini-btn">Inquire</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 12,000</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Website%20developed." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Website Developing', 'KES 12,000')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
       </div>
@@ -952,6 +1248,7 @@
       </div>
 
       <div class="catalog-grid">
+        <!-- 01 -->
         <div class="item-card">
           <div>
             <span class="item-number">01</span>
@@ -959,11 +1256,17 @@
             <p>Latest smartphone models with reliable performance and sleek designs.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 11,500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smartphones." target="_blank" class="order-mini-btn">Order</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 11,500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smartphones." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('New Model Smartphones', 'KES 11,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 02 -->
         <div class="item-card">
           <div>
             <span class="item-number">02</span>
@@ -971,11 +1274,17 @@
             <p>Dependable brand-new &amp; clean Ex-UK laptops for business, school, graphic design, and everyday work.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 18,500</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Laptops." target="_blank" class="order-mini-btn">Order</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 18,500</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Laptops." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Laptops', 'KES 18,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 03 -->
         <div class="item-card">
           <div>
             <span class="item-number">03</span>
@@ -983,11 +1292,17 @@
             <p>Modern smartwatches for fitness tracking, notifications, and daily style.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 2,200</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smart%20Watches." target="_blank" class="order-mini-btn">Order</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 2,200</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smart%20Watches." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Smart Watches', 'KES 2,200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
 
+        <!-- 04 -->
         <div class="item-card">
           <div>
             <span class="item-number">04</span>
@@ -995,8 +1310,13 @@
             <p>Wireless earpods and comfortable headphones for clear audio on the go.</p>
           </div>
           <div class="price-footer">
-            <div class="price-tag"><span>Starting From</span>KES 1,200</div>
-            <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Earpods%20/%20Headphones." target="_blank" class="order-mini-btn">Order</a>
+            <div class="price-row">
+              <div class="price-tag"><span>Starting From</span>KES 1,200</div>
+            </div>
+            <div class="card-actions">
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Earpods%20/%20Headphones." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Earpods & Ear Pads', 'KES 1,200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
+            </div>
           </div>
         </div>
       </div>
@@ -1013,7 +1333,6 @@
       </div>
 
       <div class="gallery-grid">
-        <!-- Evidence 1: Graphic Design & Branding -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Graphic Design</span>
@@ -1025,7 +1344,6 @@
           </div>
         </div>
 
-        <!-- Evidence 2: Website Development -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Web Development</span>
@@ -1037,7 +1355,6 @@
           </div>
         </div>
 
-        <!-- Evidence 3: Passport, Visa & Green Card Support -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Travel &amp; eCitizen</span>
@@ -1049,7 +1366,6 @@
           </div>
         </div>
 
-        <!-- Evidence 4: Laptops & Workstations -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Tested Laptops</span>
@@ -1061,7 +1377,6 @@
           </div>
         </div>
 
-        <!-- Evidence 5: Smartphones -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Smartphones</span>
@@ -1073,7 +1388,6 @@
           </div>
         </div>
 
-        <!-- Evidence 6: Smartwatches & Earpods -->
         <div class="evidence-card">
           <div class="evidence-img-wrap">
             <span class="evidence-category">Smart Accessories</span>
@@ -1249,7 +1563,95 @@
     </div>
   </section>
 
+  <!-- ==================== INTERACTIVE PAYMENT MODAL ==================== -->
+  <div id="paymentModal" class="payment-modal-overlay" onclick="closePaymentOnBackdrop(event)">
+    <div class="payment-modal">
+      <button type="button" class="modal-close" onclick="closePaymentModal()" aria-label="Close">&times;</button>
+
+      <div class="modal-header">
+        <span>Samtech Nexus Checkout</span>
+        <h3 id="modalItemTitle">Service / Product</h3>
+        <p id="modalItemPrice">KES 0</p>
+      </div>
+
+      <!-- Option 1: M-Pesa Till -->
+      <div class="pay-option-box">
+        <div class="pay-option-top">
+          <div class="pay-option-title"><i class="fa-solid fa-mobile-screen-button" style="color: #25D366;"></i> M-Pesa Buy Goods Till</div>
+        </div>
+        <div class="pay-option-sub">Lipa na M-Pesa &rarr; Buy Goods and Services</div>
+        <div class="pay-code-row">
+          <span class="pay-code-value" id="mpesaTillCode">1717065</span>
+          <button type="button" class="copy-btn" onclick="copyPayDetail('1717065', this)">Copy Till</button>
+        </div>
+      </div>
+
+      <!-- Option 2: I&M Bank Account -->
+      <div class="pay-option-box">
+        <div class="pay-option-top">
+          <div class="pay-option-title"><i class="fa-solid fa-building-columns" style="color: #D4AF37;"></i> I&amp;M Bank Transfer</div>
+        </div>
+        <div class="pay-option-sub">Bank: <strong>I&amp;M Bank</strong></div>
+        <div class="pay-code-row">
+          <span class="pay-code-value" id="bankAccountCode">5477430006298162</span>
+          <button type="button" class="copy-btn" onclick="copyPayDetail('5477430006298162', this)">Copy A/C</button>
+        </div>
+      </div>
+
+      <!-- Option 3: PayPal -->
+      <div class="pay-option-box">
+        <div class="pay-option-top">
+          <div class="pay-option-title"><i class="fa-brands fa-paypal" style="color: #38bdf8;"></i> PayPal (International &amp; Cards)</div>
+        </div>
+        <div class="pay-option-sub">Send payment to our official PayPal email:</div>
+        <div class="pay-code-row">
+          <span class="pay-code-value" id="paypalEmailCode">infosamtech@gmail.com</span>
+          <button type="button" class="copy-btn" onclick="copyPayDetail('infosamtech@gmail.com', this)">Copy Email</button>
+        </div>
+        <a href="https://www.paypal.com/myaccount/transfer/homepage" target="_blank" rel="noopener noreferrer" class="btn-paypal-pay">
+          <i class="fa-brands fa-paypal"></i> Open PayPal to Send
+        </a>
+      </div>
+
+      <!-- Confirm Payment on WhatsApp -->
+      <a id="confirmPaymentWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-confirm-wa">
+        <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Send Payment Confirmation on WhatsApp
+      </a>
+    </div>
+  </div>
+
   <script>
+    function openPaymentModal(itemName, itemPrice) {
+      document.getElementById('modalItemTitle').textContent = itemName;
+      document.getElementById('modalItemPrice').textContent = itemPrice;
+
+      // Pre-fill WhatsApp payment confirmation link
+      const waText = `Hello Samtech Nexus Limited,%0A%0AI have made a payment for:%0A*Item:* ${encodeURIComponent(itemName)}%0A*Amount:* ${encodeURIComponent(itemPrice)}%0A%0AHere is my transaction confirmation:`;
+      document.getElementById('confirmPaymentWaBtn').href = `https://wa.me/254793963298?text=${waText}`;
+
+      document.getElementById('paymentModal').classList.add('active');
+    }
+
+    function closePaymentModal() {
+      document.getElementById('paymentModal').classList.remove('active');
+    }
+
+    function closePaymentOnBackdrop(event) {
+      if (event.target.id === 'paymentModal') {
+        closePaymentModal();
+      }
+    }
+
+    function copyPayDetail(text, btnElement) {
+      navigator.clipboard.writeText(text).then(() => {
+        const originalText = btnElement.textContent;
+        btnElement.textContent = "Copied!";
+        setTimeout(() => {
+          btnElement.textContent = originalText;
+        }, 1800);
+      });
+    }
+
     function sendToWhatsApp(event) {
       event.preventDefault();
 
