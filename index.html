@@ -875,27 +875,59 @@
     .btn-whatsapp-direct:hover {
       background-color: var(--whatsapp-hover);
     }
-<!-- Social Media Links (TikTok & LinkedIn) -->
-<div style="margin-top: 22px; padding-top: 18px; border-top: 1px solid #334155;">
-  <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700;">
-    Connect With Us
-  </p>
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-    <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME" 
-       target="_blank" 
-       rel="noopener noreferrer"
-       style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 14px; background: #0b1120; color: #f8fafc; border: 1px solid #D4AF37; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem;">
-      <i class="fa-brands fa-tiktok" style="color: #D4AF37;"></i> TikTok
-    </a>
 
-    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" 
-       target="_blank" 
-       rel="noopener noreferrer"
-       style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 14px; background: #0b1120; color: #f8fafc; border: 1px solid #D4AF37; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem;">
-      <i class="fa-brands fa-linkedin" style="color: #D4AF37;"></i> LinkedIn
-    </a>
-  </div>
-</div>
+    /* Social Media Links in Contact Box */
+    .social-connect-wrap {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .social-connect-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 700;
+    }
+
+    .social-buttons-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn-social-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 14px;
+      background-color: var(--navy-dark);
+      color: var(--text-white);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.25s ease;
+    }
+
+    .btn-social-gold i {
+      color: var(--gold);
+      transition: color 0.25s ease;
+    }
+
+    .btn-social-gold:hover {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+    }
+
+    .btn-social-gold:hover i {
+      color: var(--navy-dark);
+    }
+
     .contact-form-card {
       padding: 40px;
     }
@@ -968,6 +1000,35 @@
 
     .btn-submit:hover {
       background-color: var(--whatsapp-hover);
+    }
+
+    /* ==================== COPYRIGHT FOOTER ==================== */
+    .site-footer {
+      background-color: #070b14;
+      border-top: 1px solid var(--border);
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-brand {
+      color: var(--text-white);
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .footer-brand span {
+      color: var(--gold);
+    }
+
+    .footer-legal {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: var(--text-muted);
     }
 
     @media (max-width: 960px) {
@@ -1049,7 +1110,7 @@
               <div class="price-tag"><span>Starting From</span>KES 500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Flyer%20Designing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Flyer%20Designing." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Flyer Designing', 'KES 500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1067,7 +1128,7 @@
               <div class="price-tag"><span>Starting From</span>KES 700</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Poster%20Designing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Poster%20Designing." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Poster Designing', 'KES 700')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1085,7 +1146,7 @@
               <div class="price-tag"><span>Starting From</span>KES 600</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Invitation%20Cards." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Invitation%20Cards." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Invitation Cards', 'KES 600')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1103,7 +1164,7 @@
               <div class="price-tag"><span>Design / Print</span>KES 500 – 2,500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Business%20Cards." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20to%20inquire%20about%20Business%20Cards." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Business Cards', 'KES 500 – 2,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1121,7 +1182,7 @@
               <div class="price-tag"><span>Service Fee</span>KES 500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20assistance%20with%20Green%20Card%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20assistance%20with%20Green%20Card%20Application." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Green Card Application', 'KES 500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1139,7 +1200,7 @@
               <div class="price-tag"><span>Service Fee</span>KES 1,000</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Passport%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Passport%20Application." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Passport Application', 'KES 1,000')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1157,7 +1218,7 @@
               <div class="price-tag"><span>Starting From</span>KES 2,500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Visa%20Application." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20help%20with%20Visa%20Application." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Visa Application', 'KES 2,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1175,7 +1236,7 @@
               <div class="price-tag"><span>Starting From</span>KES 200</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20KRA%20PIN%20Services." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20KRA%20PIN%20Services." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('KRA PIN Services', 'KES 200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1193,7 +1254,7 @@
               <div class="price-tag"><span>Starting From</span>KES 3,500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Portfolio%20created." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Portfolio%20created." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Portfolio Creation', 'KES 3,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1211,7 +1272,7 @@
               <div class="price-tag"><span>Starting From</span>KES 800</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Resume%20/%20CV%20Writing." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Resume%20/%20CV%20Writing." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Resume / CV Writing', 'KES 800')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1229,7 +1290,7 @@
               <div class="price-tag"><span>Starting From</span>KES 300</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Editing%20Services." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20need%20Editing%20Services." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Editing Services', 'KES 300')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1247,7 +1308,7 @@
               <div class="price-tag"><span>Starting From</span>KES 12,000</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Website%20developed." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20would%20like%20a%20Website%20developed." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Website Developing', 'KES 12,000')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1280,7 +1341,7 @@
               <div class="price-tag"><span>Starting From</span>KES 11,500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smartphones." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smartphones." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('New Model Smartphones', 'KES 11,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1298,7 +1359,7 @@
               <div class="price-tag"><span>Starting From</span>KES 18,500</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Laptops." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Laptops." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Laptops', 'KES 18,500')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1316,7 +1377,7 @@
               <div class="price-tag"><span>Starting From</span>KES 2,200</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smart%20Watches." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Smart%20Watches." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Smart Watches', 'KES 2,200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1334,7 +1395,7 @@
               <div class="price-tag"><span>Starting From</span>KES 1,200</div>
             </div>
             <div class="card-actions">
-              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Earpods%20/%20Headphones." target="_blank" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
+              <a href="https://wa.me/254793963298?text=Hello%20Samtech%20Nexus,%20I%20want%20to%20inquire%20about%20Earpods%20/%20Headphones." target="_blank" rel="noopener noreferrer" class="order-mini-btn"><i class="fa-brands fa-whatsapp"></i> Inquire</a>
               <button type="button" class="pay-mini-btn" onclick="openPaymentModal('Earpods & Ear Pads', 'KES 1,200')"><i class="fa-solid fa-wallet"></i> Pay Now</button>
             </div>
           </div>
@@ -1543,6 +1604,26 @@
              class="btn-whatsapp-direct">
             <i class="fa-brands fa-whatsapp" style="font-size: 1.3rem;"></i> Chat Directly on WhatsApp
           </a>
+
+          <!-- TikTok & LinkedIn Links -->
+          <div class="social-connect-wrap">
+            <p class="social-connect-label">Connect With Us</p>
+            <div class="social-buttons-grid">
+              <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn-social-gold">
+                <i class="fa-brands fa-tiktok"></i> TikTok
+              </a>
+
+              <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn-social-gold">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+              </a>
+            </div>
+          </div>
         </div>
 
         <div class="contact-form-card">
@@ -1582,6 +1663,18 @@
       </div>
     </div>
   </section>
+
+  <!-- ==================== COPYRIGHT FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">
+        &copy; 2026 <span>Samtech Nexus Limited</span>. All Rights Reserved.
+      </p>
+      <p class="footer-legal">
+        All original text, custom graphics, branding, and website code on this site are the intellectual property of Samtech Nexus Limited. Unauthorized reproduction, duplication, or redistribution without prior written permission is strictly prohibited.
+      </p>
+    </div>
+  </footer>
 
   <!-- ==================== INTERACTIVE PAYMENT MODAL ==================== -->
   <div id="paymentModal" class="payment-modal-overlay" onclick="closePaymentOnBackdrop(event)">
@@ -1686,16 +1779,6 @@
       window.open(whatsappURL, '_blank');
     }
   </script>
-<!-- ==================== COPYRIGHT FOOTER ==================== -->
-<footer style="background-color: #070b14; border-top: 1px solid #334155; padding: 28px 20px; text-align: center; color: #94a3b8; font-size: 0.88rem;">
-  <div class="container">
-    <p style="color: #f8fafc; font-weight: 700; margin-bottom: 6px;">
-      &copy; 2026 <span style="color: #D4AF37;">Samtech Nexus Limited</span>. All Rights Reserved.
-    </p>
-    <p style="max-width: 700px; margin: 0 auto; font-size: 0.8rem; line-height: 1.5;">
-      All original text, custom graphics, branding, and website code on this site are the intellectual property of Samtech Nexus Limited. Unauthorized reproduction, duplication, or redistribution without prior written permission is strictly prohibited.
-    </p>
-  </div>
-</footer>
+
 </body>
 </html>
